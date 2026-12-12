@@ -1,0 +1,3 @@
+Danilo Client (Fabric 1.20.1) - menu: Right Shift. Zoom: C.
+Capas: coloque .png de capa (64x32, 128x64, 256x128...) em .minecraft/config/danilo-capes e use o botao Recarregar.
+Profiles: .minecraft/config/danilo-profiles. Teclas para trocar de profile: Opcoes > Controles > Danilo Client.
